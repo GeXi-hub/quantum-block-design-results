@@ -2,7 +2,7 @@
 
 **ECTFF existence, constructions and structured obstructions** · curated by Xi Ge · [ORCID](https://orcid.org/0009-0009-3316-5622) · [Research portal](https://gexi-hub.github.io/)
 
-This independent research register records equichordal tight fusion frames (ECTFFs) as quantum projective block designs, with precise scopes, reproducible certificates and full mathematical proof modules. In this initial release, ECTFF(d,N,r) denotes N rank-r Hermitian projections in dimension d, with tight sum and constant pairwise trace overlap. This is not an exhaustive survey or a claim that alternative quantum block design definitions are equivalent.
+This independent research register records equichordal tight fusion frames (ECTFFs) as quantum projective block designs, with precise scopes, reproducible certificates and full mathematical proof modules. In this initial release, ECTFF(d,N,r) denotes N rank-r Hermitian projections in dimension d, with tight sum and constant pairwise trace overlap. This is not an exhaustive survey or a claim that alternative quantum block design definitions are equivalent. A separate, explicitly defined completely positive map model is recorded below and never mixed into ECTFF counts.
 
 ## Representative results
 
@@ -29,15 +29,23 @@ The 28 December audit adds eight analytic proof groups. These are not new ordina
 | QBD-012 | Obstruction to the tensor-block ansatz | [Proof](structural-obstructions.md#qbd-012--tensor-block-obstruction-for-maximal-half-rank-ectffs) |
 | QBD-013 | Nonexistence of regular abelian covariance at ECTFF(4,16,2), not of the frame itself | [Proof](structural-obstructions.md#qbd-013--four-dimensional-regular-abelian-covariance-exclusion) |
 
+## Separate completely positive map model
+
+| Record | Result | Evidence |
+|---|---|---|
+| QBD-014 | Balanced CP maps from M₃ to M₅ with isotropic Hilbert–Schmidt adjoint composition: feasible c exactly [0,1] | [Complete proof](cp-map-53.md), [exact rational checks](verify_cp53.py) |
+
+This is the exact spectrum for the specified ordered pair in a different, explicitly defined model. It is not an ECTFF existence parameter or an additional ECTFF frame. Other candidate CP-map parameters remain outside the current public scope.
+
 [Machine-readable result register](results.csv) · [Finite parameter index](parameters.csv) · [Source and coverage audit](COVERAGE.md) · [SHA-256 manifest](SHA256SUMS.txt)
 
-The two finite existence groups give **50 distinct positive parameter records** after removing their common (4,16,2) point; one infinite family is indexed separately. Its q=3 point is already in the four-dimensional spectrum. These are parameter instances and grouped proof records, not 50 independent theorems or globally confirmed first discoveries. The remaining ten groups (QBD-004–013) are structural, arithmetic or restricted-model results, not ordinary parameter status changes.
+The two finite existence groups give **50 distinct positive parameter records** after removing their common (4,16,2) point; one infinite family is indexed separately. Its q=3 point is already in the four-dimensional spectrum. These are parameter instances and grouped proof records, not 50 independent theorems or globally confirmed first discoveries. The ten ECTFF groups QBD-004–013 are structural, arithmetic or restricted-model results, not ordinary parameter status changes. QBD-014 is one exact spectrum in the separate CP-map model.
 
 ## Reproducibility
 
 The algebraic construction, exact rational interval argument and Weyl-orbit a posteriori existence theorem are included as proof notes. Run **python ECTFF_4_N_2.py --exact-only** for the critical rational interval checks; optional NumPy construction diagnostics are not a substitute for the proof. For the Weyl–Heisenberg fixed parameters, extract the certificate archive and follow its README instructions. All 34 fixed-input Weyl certificates were freshly replayed and matched the original logs byte for byte. Numerical certificate inequalities use exact integer comparisons; floating arithmetic only proposes a factorization candidate.
 
-This repository excludes unpublished full manuscripts and results without complete independently reviewable proof modules. The newly added general analytic proofs retain their assumptions; fixed-point computational local classifications and exploratory channel-design results are held apart, not counted as solved here. Reproduce finite arithmetic and matrix-identity checks for QBD-006 and QBD-013 using [verify_structural.py](verify_structural.py) (see [log](structural-verification.log)); these support the analytic proofs, not a substitute for them.
+This repository excludes unpublished full manuscripts and results without complete independently reviewable proof modules. The newly added general analytic proofs retain their assumptions; fixed-point computational local classifications and the remaining exploratory channel-design results are held apart, not counted as solved here. Reproduce finite arithmetic and matrix-identity checks for QBD-006 and QBD-013 using [verify_structural.py](verify_structural.py) (see [log](structural-verification.log)); these support the analytic proofs, not a substitute for them. For QBD-014, [verify_cp53.py](verify_cp53.py) checks rational spectral bounds, four bilinear corner polynomials, 81 symbolic Gram coefficients and balance conditions ([log](cp53-verification.log)). The Chern-class proof is analytic.
 
 ## Citation and license
 
