@@ -49,4 +49,4 @@ This repository excludes unpublished full manuscripts and results without comple
 
 ## Citation and license
 
-Cite the result ID and immutable commit; there is no Zenodo DOI for this independent register yet. Code MIT; original proof notes and data CC BY 4.0; third-party rights retained. [License scope](LICENSE-RESULTS.md) · [Citation](CITATION.cff) · [Research assistance](AI_ASSISTANCE.md).
+Cite the result ID and immutable commit; there is no Zenodo DOI for this independent register yet. Code MIT; original proof notes and data CC BY 4.0; third-party rights retained. [License scope](LICENSE-RESULTS.md) · [Citation](CITATION.cff) · [Research assistance](RESEARCH_ASSISTANCE.md).
