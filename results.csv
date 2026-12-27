@@ -1,0 +1,6 @@
+id,kind,statement,proof,evidence,scope
+QBD-001,exact existence spectrum,"ECTFF(4,N,2) iff 2<=N<=16",four-dimensional-spectrum.md,analytic constructions; exact interval replay,15 parameter points; five scoped construction candidates
+QBD-002,finite existence range,"ECTFF(2m,4m^2,m) for 1<=m<=36",maximal-half-rank.md,analytic certification and 34 fixed integer inputs,36 points; d2 known and d4 overlap QBD-001
+QBD-003,infinite existence family,"ECTFF(q+1,q^2+q+2,(q+1)/2), prime powers q=3 mod 4",singer-paley-family.md,analytic Singer-Paley construction,q=3 overlaps QBD-001; known ingredients attributed
+QBD-004,structural sharp bound,"commuting-unitary one-nontrivial-orbit half-rank frames, N<=d^2-d+2",singer-paley-family.md#qbd-004--sharp-commuting-unitary-one-orbit-bound,analytic proof,specified symmetry model only
+QBD-005,structural witness,nontransitivity of specified N=16 construction,nontransitivity.md,analytic proof,not all maximal frames

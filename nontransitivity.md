@@ -1,0 +1,5 @@
+# QBD-005 — A specified maximal sixteen-point example is nontransitive
+
+Use exactly the N=16 construction of [QBD-001](four-dimensional-spectrum.md), including the notation B_i±, Q, S, K, W and L0. It is not transitive under simultaneous unitary conjugations.
+
+**Proof.** The pair property (P+P'−I)^2 being scalar is equivalent to B∧B'=0 by the Clifford identity and simplicity. Each B_i^+,B_i^- shares f_i and hence satisfies the property. Q's simple plane lies in R5 and is S-invariant, so contains no f_i (otherwise the entire R5). The plane of B_i± meets R5 only in R f_i, hence Q∧B_i±≠0. If Q∧S^iK=0 for one i, S-invariance gives it for all; summing yields Q∧[L0]_c=0. But Q=[W]_c and L0=−W−2U are linearly independent in the constant two-dimensional bivector space. Q would then wedge to zero with the entire constant space, contradicting nondegenerate polarization of its Plücker quadratic x²−xy−y². Thus Q has no compatible pair while B_i± do, forbidding transitive unitary symmetry. In particular this example is not a Weyl–Heisenberg orbit. This is a specified witness, not a classification of all maximal ECTFFs. ∎

@@ -1,0 +1,51 @@
+d,N,r,status,proof,classification
+4,2,2,exists,QBD-001,earlier or alternative construction
+4,3,2,exists,QBD-001,earlier or alternative construction
+4,4,2,exists,QBD-001,earlier or alternative construction
+4,5,2,exists,QBD-001,earlier or alternative construction
+4,6,2,exists,QBD-001,earlier or alternative construction
+4,7,2,exists,QBD-001,earlier or alternative construction
+4,8,2,exists,QBD-001,earlier or alternative construction
+4,9,2,exists,QBD-001,earlier or alternative construction
+4,10,2,exists,QBD-001,earlier or alternative construction
+4,11,2,exists,QBD-001,scoped construction candidate
+4,12,2,exists,QBD-001,scoped construction candidate
+4,13,2,exists,QBD-001,earlier or alternative construction
+4,14,2,exists,QBD-001,scoped construction candidate
+4,15,2,exists,QBD-001,scoped construction candidate
+4,16,2,exists,QBD-001,scoped construction candidate
+2,4,1,exists,QBD-002,known Pauli tetrahedron
+6,36,3,exists,QBD-002,fixed certified WH input; priority scoped
+8,64,4,exists,QBD-002,fixed certified WH input; priority scoped
+10,100,5,exists,QBD-002,fixed certified WH input; priority scoped
+12,144,6,exists,QBD-002,fixed certified WH input; priority scoped
+14,196,7,exists,QBD-002,fixed certified WH input; priority scoped
+16,256,8,exists,QBD-002,fixed certified WH input; priority scoped
+18,324,9,exists,QBD-002,fixed certified WH input; priority scoped
+20,400,10,exists,QBD-002,fixed certified WH input; priority scoped
+22,484,11,exists,QBD-002,fixed certified WH input; priority scoped
+24,576,12,exists,QBD-002,fixed certified WH input; priority scoped
+26,676,13,exists,QBD-002,fixed certified WH input; priority scoped
+28,784,14,exists,QBD-002,fixed certified WH input; priority scoped
+30,900,15,exists,QBD-002,fixed certified WH input; priority scoped
+32,1024,16,exists,QBD-002,fixed certified WH input; priority scoped
+34,1156,17,exists,QBD-002,fixed certified WH input; priority scoped
+36,1296,18,exists,QBD-002,fixed certified WH input; priority scoped
+38,1444,19,exists,QBD-002,fixed certified WH input; priority scoped
+40,1600,20,exists,QBD-002,fixed certified WH input; priority scoped
+42,1764,21,exists,QBD-002,fixed certified WH input; priority scoped
+44,1936,22,exists,QBD-002,fixed certified WH input; priority scoped
+46,2116,23,exists,QBD-002,fixed certified WH input; priority scoped
+48,2304,24,exists,QBD-002,fixed certified WH input; priority scoped
+50,2500,25,exists,QBD-002,fixed certified WH input; priority scoped
+52,2704,26,exists,QBD-002,fixed certified WH input; priority scoped
+54,2916,27,exists,QBD-002,fixed certified WH input; priority scoped
+56,3136,28,exists,QBD-002,fixed certified WH input; priority scoped
+58,3364,29,exists,QBD-002,fixed certified WH input; priority scoped
+60,3600,30,exists,QBD-002,fixed certified WH input; priority scoped
+62,3844,31,exists,QBD-002,fixed certified WH input; priority scoped
+64,4096,32,exists,QBD-002,fixed certified WH input; priority scoped
+66,4356,33,exists,QBD-002,fixed certified WH input; priority scoped
+68,4624,34,exists,QBD-002,fixed certified WH input; priority scoped
+70,4900,35,exists,QBD-002,fixed certified WH input; priority scoped
+72,5184,36,exists,QBD-002,fixed certified WH input; priority scoped
