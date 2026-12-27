@@ -14,15 +14,30 @@ This independent research register records equichordal tight fusion frames (ECTF
 | QBD-004 | Sharp N ≤ d²−d+2 in the one-nontrivial-orbit commuting-unitary model | [Scoped bound](singer-paley-family.md#qbd-004--sharp-commuting-unitary-one-orbit-bound) |
 | QBD-005 | The given sixteen-point ECTFF is not transitive under simultaneous unitaries | [Proof](nontransitivity.md) |
 
+## Arithmetic, local geometry and structural restrictions
+
+The 28 December audit adds eight analytic proof groups. These are not new ordinary ECTFF existence parameter points.
+
+| Record | Result | Evidence |
+|---|---|---|
+| QBD-006 | Triple-trace algebra, realization-field degree constraints and trace quadratic forms | [Proof](realization-fields.md#qbd-006--triple-trace-algebra-and-degree-restrictions) |
+| QBD-007 | Exact minimum extension degree lcm(index, η), conditional on a number-field triple-trace field | [Proof](realization-fields.md#qbd-007--exact-minimal-realization-field-degree-under-the-number-field-hypothesis) |
+| QBD-008 | Local analytic reduction and smoothness criterion | [Proof](local-geometry.md#qbd-008--exact-local-reduction-and-smoothness-criterion) |
+| QBD-009 | Conditional fixed-subgroup dimension and generic stabilizers | [Proof](local-geometry.md#qbd-009--fixed-subgroup-dimensions-for-the-single-fixed-point-group-action) |
+| QBD-010 | Linearized Jacobian defect forced by regular symmetry | [Proof](local-geometry.md#qbd-010--regular-symmetry-forces-a-nonzero-jacobian-defect) |
+| QBD-011 | Real triple-trace equivalence and infinitesimal separation | [Proof](structural-obstructions.md#qbd-011--real-triple-traces-and-infinitesimal-unitary-separation) |
+| QBD-012 | Obstruction to the tensor-block ansatz | [Proof](structural-obstructions.md#qbd-012--tensor-block-obstruction-for-maximal-half-rank-ectffs) |
+| QBD-013 | Nonexistence of regular abelian covariance at ECTFF(4,16,2), not of the frame itself | [Proof](structural-obstructions.md#qbd-013--four-dimensional-regular-abelian-covariance-exclusion) |
+
 [Machine-readable result register](results.csv) · [Finite parameter index](parameters.csv) · [Source and coverage audit](COVERAGE.md) · [SHA-256 manifest](SHA256SUMS.txt)
 
-The two finite existence groups give **50 distinct positive parameter records** after removing their common (4,16,2) point; one infinite family is indexed separately. Its q=3 point is already in the four-dimensional spectrum. These are parameter instances and grouped proof records, not 50 independent theorems or globally confirmed first discoveries. The final two entries are structural statements.
+The two finite existence groups give **50 distinct positive parameter records** after removing their common (4,16,2) point; one infinite family is indexed separately. Its q=3 point is already in the four-dimensional spectrum. These are parameter instances and grouped proof records, not 50 independent theorems or globally confirmed first discoveries. The remaining ten groups (QBD-004–013) are structural, arithmetic or restricted-model results, not ordinary parameter status changes.
 
 ## Reproducibility
 
 The algebraic construction, exact rational interval argument and Weyl-orbit a posteriori existence theorem are included as proof notes. Run **python ECTFF_4_N_2.py --exact-only** for the critical rational interval checks; optional NumPy construction diagnostics are not a substitute for the proof. For the Weyl–Heisenberg fixed parameters, extract the certificate archive and follow its README instructions. All 34 fixed-input Weyl certificates were freshly replayed and matched the original logs byte for byte. Numerical certificate inequalities use exact integer comparisons; floating arithmetic only proposes a factorization candidate.
 
-This repository excludes unpublished full manuscripts and results without complete independently reviewable proof modules. Broader local-geometry, realization-field and exploratory channel-design results are held for later audit, not counted as solved here.
+This repository excludes unpublished full manuscripts and results without complete independently reviewable proof modules. The newly added general analytic proofs retain their assumptions; fixed-point computational local classifications and exploratory channel-design results are held apart, not counted as solved here. Reproduce finite arithmetic and matrix-identity checks for QBD-006 and QBD-013 using [verify_structural.py](verify_structural.py) (see [log](structural-verification.log)); these support the analytic proofs, not a substitute for them.
 
 ## Citation and license
 
