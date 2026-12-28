@@ -24,3 +24,7 @@ New grouped records QBD-006–013 derive from the two R3 manuscripts, specifical
 ## Separate CP-map model, exact pair (5,3)
 
 The additional grouped result QBD-014 is a fully specified exact interval in the CP-map definition, not an ECTFF parameter. The original R1 argument's critical highest-singular-line comparison was independently revised using the doubly stochastic overlap matrix and a strict four-corner bilinear inequality; the complete repaired proof and topological obstruction are in [cp-map-53.md](cp-map-53.md). All four corner polynomials and 81 exact Gram coefficients of the construction were checked along with the spectral rational bound and trace/unit conditions. Existing Choi, Birkhoff and Chern-class theory is credited. A scoped search did not retrieve a direct equivalent theorem for these map equations and this pair; this is not a global priority certification. The remaining R1 contents, including unsolved five-dimensional small-m improving cases, are not included without their own full audit. No ECTFF parameters or counts changed.
+
+## CP-map R8 recovery (28 December 2026)
+
+QBD-015–019 recover five additional grouped statements in the same model as QBD-014. R8 explicitly credits Faraji–Khanian (arXiv:2605.15439v1, Lemma 38), Datta–Holevo (quant-ph/0510145), and Basu–Kundu (arXiv:2207.13302, Theorem 5.4). The s=v−1 existence subfamily and cyclic flag index are prior work. Other conclusions are scoped candidates, not claims of global priority. See CP_R8_RECOVERY.md for precise proofs and boundaries. No change to ECTFF parameters.csv.

@@ -1,0 +1,16 @@
+verify_R1.py
+PASS rational constants in the analytic and topological arguments
+PASS finite dimension consistency check: 321372 integer inequalities (not an exhaustive existence test)
+PASS exact complement: v=3, m=2, s=2, b=8, c=7/3, h=1/9, all 81 HS identities
+PASS exact complement: v=3, m=3, s=2, b=11, c=10/3, h=1/9, all 81 HS identities
+PASS exact complement: v=5, m=9, s=3, b=48, c=46/5, h=2/25, all 625 HS identities
+PASS exact complement: v=5, m=10, s=3, b=53, c=51/5, h=2/25, all 625 HS identities
+ALL CHECKS PASSED
+
+verify_R2.py
+PASS critical rational constants; rank-proof algebra checked for 3<=v<=100, 1<=s<v
+PASS independent dense Kraus verification v=3,m=2,s=2,b=8,c=7/3,h=1/9; 81 inner products
+PASS independent dense Kraus verification v=3,m=3,s=2,b=11,c=10/3,h=1/9; 81 inner products
+PASS independent dense Kraus verification v=5,m=9,s=3,b=48,c=46/5,h=2/25; 625 inner products
+PASS independent dense Kraus verification v=5,m=10,s=3,b=53,c=51/5,h=2/25; 625 inner products
+ALL INDEPENDENT CHECKS PASSED

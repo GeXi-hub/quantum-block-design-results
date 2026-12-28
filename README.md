@@ -35,11 +35,15 @@ The 28 December audit adds eight analytic proof groups. These are not new ordina
 |---|---|---|
 | QBD-014 | Balanced CP maps from M₃ to M₅ with isotropic Hilbert–Schmidt adjoint composition: feasible c exactly [0,1] | [Complete proof](cp-map-53.md), [exact rational checks](verify_cp53.py) |
 
-This is the exact spectrum for the specified ordered pair in a different, explicitly defined model. It is not an ECTFF existence parameter or an additional ECTFF frame. Other candidate CP-map parameters remain outside the current public scope.
+This is the exact spectrum for that pair in a distinct model, not an ECTFF parameter.
+
+### 28 December CP-map R8 recovery
+
+[Five more grouped records QBD-015–019](CP_R8_RECOVERY.md) include the general bounds, range-complement construction, layered existence theorem, Kraus rank obstructions and **the complete input-dimension-three spectrum**. If b=3m+s, the maximum is m+1/3 when s=2 and m≥2, and m otherwise. Earlier complementary-channel results are credited, and QBD-014 is not counted twice. [Four fixed witness parameters](CP_R8_POINTS.csv) · [Two exact verifiers](CP_R8_VERIFICATION.zip) · [Fresh replay](CP_R8_RECHECK.log). No new ECTFF points or DOI. The remaining five-dimensional and six-dimensional cases are not claimed resolved.
 
 [Machine-readable result register](results.csv) · [Finite parameter index](parameters.csv) · [Source and coverage audit](COVERAGE.md) · [SHA-256 manifest](SHA256SUMS.txt)
 
-The two finite existence groups give **50 distinct positive parameter records** after removing their common (4,16,2) point; one infinite family is indexed separately. Its q=3 point is already in the four-dimensional spectrum. These are parameter instances and grouped proof records, not 50 independent theorems or globally confirmed first discoveries. The ten ECTFF groups QBD-004–013 are structural, arithmetic or restricted-model results, not ordinary parameter status changes. QBD-014 is one exact spectrum in the separate CP-map model.
+The two finite existence groups give **50 distinct positive parameter records** after removing their common (4,16,2) point; one infinite family is indexed separately. Its q=3 point is already in the four-dimensional spectrum. These are parameter instances and grouped proof records, not 50 independent theorems or globally confirmed first discoveries. The ten ECTFF groups QBD-004–013 are structural, arithmetic or restricted-model results, not ordinary parameter status changes. QBD-014 and QBD-015–019 belong to the separate CP-map model.
 
 ## Reproducibility
 
