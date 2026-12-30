@@ -4,6 +4,10 @@
 
 This independent research register records equichordal tight fusion frames (ECTFFs) as quantum projective block designs, with precise scopes, reproducible certificates and full mathematical proof modules. In this initial release, ECTFF(d,N,r) denotes N rank-r Hermitian projections in dimension d, with tight sum and constant pairwise trace overlap. This is not an exhaustive survey or a claim that alternative quantum block design definitions are equivalent. A separate, explicitly defined completely positive map model is recorded below and never mixed into ECTFF counts.
 
+## 30 December — related verified supplementary results
+
+[Completely positive combinatorial superoperators](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/CP_COMBINATORIAL_SUPEROPERATORS.md): explicit cyclic witnesses and scoped integer/rectangular restrictions and Weyl exclusions. This is a separate model, not an ECTFF existence parameter. No unrestricted dimension-ten exclusion is claimed. The [fixed dated supplementary archive](https://doi.org/10.5281/zenodo.25791844) includes proof notes, exact programs and checksums. See the [central result register](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/HISTORICAL_RESULTS_2026-12-30.md). Prior release counts and DOIs remain unchanged.
+
 ## Representative results
 
 | Record | Result | Evidence |
